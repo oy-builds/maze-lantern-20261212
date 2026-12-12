@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Maze — find the key, feed the light, escape</title>
+<meta name="description" content="A lantern-lit maze game: find the golden key, keep your oil burning, dodge the wisps, fill the map and reach the EXIT.">
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Lantern Maze game canvas. Move with WASD or arrow keys, sprint with Shift, click a corridor to walk there, F for flare, C for chalk, P to pause."></canvas>
+  <p id="status" role="status" aria-live="polite">Lantern Maze: find the golden key, then reach the EXIT before your lantern oil runs out.</p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
